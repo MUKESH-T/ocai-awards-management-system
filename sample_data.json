@@ -1,0 +1,88 @@
+{
+  "note": "Illustrative only. Replace example ObjectIds and dates. Password values are placeholders, not usable hashes.",
+  "users": [
+    {
+      "_id": {
+        "$oid": "66a100000000000000000001"
+      },
+      "name": "Test User",
+      "email": "testuser@example.com",
+      "password": "<BCRYPT_HASH>",
+      "role": "user",
+      "createdAt": {
+        "$date": "2026-12-01T09:00:00.000Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-01T09:00:00.000Z"
+      }
+    },
+    {
+      "_id": {
+        "$oid": "66a100000000000000000002"
+      },
+      "name": "admin",
+      "email": "admin@example.com",
+      "password": "<BCRYPT_HASH>",
+      "role": "admin",
+      "createdAt": {
+        "$date": "2026-12-01T08:00:00.000Z"
+      },
+      "updatedAt": {
+        "$date": "2026-12-01T08:00:00.000Z"
+      }
+    }
+  ],
+  "awards": [
+    {
+      "_id": {
+        "$oid": "66a200000000000000000001"
+      },
+      "title": "Best Young Innovator",
+      "description": "Recognises a young person for an innovative idea or solution.",
+      "criteria": "Innovation, originality, and measurable impact.",
+      "isActive": true
+    },
+    {
+      "_id": {
+        "$oid": "66a200000000000000000002"
+      },
+      "title": "Best Social Impact Leader",
+      "description": "Recognises leadership that creates positive community impact.",
+      "criteria": "Leadership, community benefit, and sustainability.",
+      "isActive": true
+    },
+    {
+      "_id": {
+        "$oid": "66a200000000000000000003"
+      },
+      "title": "Best Digital Creator",
+      "description": "Recognises outstanding digital creativity and content.",
+      "criteria": "Creativity, originality, and audience value.",
+      "isActive": false
+    }
+  ],
+  "nominations": [
+    {
+      "_id": {
+        "$oid": "66a300000000000000000001"
+      },
+      "nominationId": "OCAI-2026-000001",
+      "user": {
+        "$oid": "66a100000000000000000001"
+      },
+      "award": {
+        "$oid": "66a200000000000000000001"
+      },
+      "nomineeName": "Ananya Kumar",
+      "nomineeEmail": "ananya@example.com",
+      "nomineePhone": "9876543210",
+      "age": 16,
+      "reason": "Created a community learning initiative for students.",
+      "guardianName": "Ravi Kumar",
+      "guardianEmail": "ravi@example.com",
+      "guardianMobile": "9876501234",
+      "status": "Pending",
+      "remarks": ""
+    }
+  ]
+}
